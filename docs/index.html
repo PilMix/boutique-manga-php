@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Catalogue</title>
+        <link rel="stylesheet" href="ressources/css/navstyle.css">
+        <link rel="stylesheet" href="ressources/css/Admin.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a class="logo" href="index.html">Site Manga</a>
+                <div class="nav-liens">
+                    <a href="index.html">Catalogue</a>
+                    <a href="panier.html">Panier (<span data-nb-panier>0</span>)</a>
+                    <a href="compte.html">Connexion</a>
+                    <a class="bouton-nav" href="compte.html">Créer un compte</a>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="alert alert-info">Démo statique du projet R3.01 : catalogue et panier fonctionnent dans le navigateur. Les comptes, commandes et l'administration demandent le serveur PHP (<a href="https://github.com/PilMix/boutique-manga-php">code sur GitHub</a>).</div>
+<h1>Catalogue</h1>
+<div class="catalogue">
+        <div class="carte-manga">
+            <a href="manga-1.html"><img src="ressources/img/one-piece-1.jpg" alt="One Piece - Tome 1"></a>
+            <h2><a href="manga-1.html">One Piece - Tome 1</a></h2>
+            <p class="auteur">Eiichiro Oda</p>
+            <p class="prix">6,90 €</p>
+            <p class="en-stock">En stock</p>
+        </div>
+        <div class="carte-manga">
+            <a href="manga-2.html"><img src="ressources/img/naruto-1.jpg" alt="Naruto - Tome 1"></a>
+            <h2><a href="manga-2.html">Naruto - Tome 1</a></h2>
+            <p class="auteur">Masashi Kishimoto</p>
+            <p class="prix">6,85 €</p>
+            <p class="en-stock">En stock</p>
+        </div>
+        <div class="carte-manga">
+            <a href="manga-3.html"><img src="ressources/img/dragon-ball-1.jpg" alt="Dragon Ball - Tome 1"></a>
+            <h2><a href="manga-3.html">Dragon Ball - Tome 1</a></h2>
+            <p class="auteur">Akira Toriyama</p>
+            <p class="prix">6,95 €</p>
+            <p class="en-stock">En stock</p>
+        </div>
+        <div class="carte-manga">
+            <a href="manga-4.html"><img src="ressources/img/berserk-1.jpg" alt="Berserk - Tome 1"></a>
+            <h2><a href="manga-4.html">Berserk - Tome 1</a></h2>
+            <p class="auteur">Kentaro Miura</p>
+            <p class="prix">7,90 €</p>
+            <p class="en-stock">En stock</p>
+        </div>
+        <div class="carte-manga">
+            <a href="manga-5.html"><img src="ressources/img/jujutsu-kaisen-1.jpg" alt="Jujutsu Kaisen - Tome 1"></a>
+            <h2><a href="manga-5.html">Jujutsu Kaisen - Tome 1</a></h2>
+            <p class="auteur">Gege Akutami</p>
+            <p class="prix">6,90 €</p>
+            <p class="en-stock">En stock</p>
+        </div>
+        <div class="carte-manga">
+            <a href="manga-6.html"><img src="ressources/img/the-quintessential-quintuplets-1.jpg" alt="The Quintessential Quintuplets - Tome 1"></a>
+            <h2><a href="manga-6.html">The Quintessential Quintuplets - Tome 1</a></h2>
+            <p class="auteur">Negi Haruba</p>
+            <p class="prix">6,99 €</p>
+            <p class="en-stock">En stock</p>
+        </div>
+        <div class="carte-manga">
+            <a href="manga-7.html"><img src="ressources/img/vinland-saga-1.jpg" alt="Vinland Saga - Tome 1"></a>
+            <h2><a href="manga-7.html">Vinland Saga - Tome 1</a></h2>
+            <p class="auteur">Makoto Yukimura</p>
+            <p class="prix">8,45 €</p>
+            <p class="en-stock">En stock</p>
+        </div>
+        <div class="carte-manga">
+            <a href="manga-8.html"><img src="ressources/img/your-lie-in-april-1.jpg" alt="Your Lie in April - Tome 1"></a>
+            <h2><a href="manga-8.html">Your Lie in April - Tome 1</a></h2>
+            <p class="auteur">Naoshi Arakawa</p>
+            <p class="prix">6,95 €</p>
+            <p class="indisponible">Indisponible</p>
+        </div>
+</div>
+        </main>
+        <footer>
+            <p>Site de vente de Mangas</p>
+        </footer>
+        <script>var MANGAS = {"1": {"nom": "One Piece - Tome 1", "img": "one-piece-1.jpg", "prix": 6.9, "stock": 25}, "2": {"nom": "Naruto - Tome 1", "img": "naruto-1.jpg", "prix": 6.85, "stock": 18}, "3": {"nom": "Dragon Ball - Tome 1", "img": "dragon-ball-1.jpg", "prix": 6.95, "stock": 12}, "4": {"nom": "Berserk - Tome 1", "img": "berserk-1.jpg", "prix": 7.9, "stock": 8}, "5": {"nom": "Jujutsu Kaisen - Tome 1", "img": "jujutsu-kaisen-1.jpg", "prix": 6.9, "stock": 30}, "6": {"nom": "The Quintessential Quintuplets - Tome 1", "img": "the-quintessential-quintuplets-1.jpg", "prix": 6.99, "stock": 4}, "7": {"nom": "Vinland Saga - Tome 1", "img": "vinland-saga-1.jpg", "prix": 8.45, "stock": 15}, "8": {"nom": "Your Lie in April - Tome 1", "img": "your-lie-in-april-1.jpg", "prix": 6.95, "stock": 0}};</script>
+        <script src="ressources/panier.js"></script>
+    </body>
+</html>
