@@ -1,0 +1,6 @@
+; Copier ce fichier en ConfigurationBaseDeDonnees.ini et renseigner ses propres accès.
+nomHote = localhost
+nomBaseDeDonnees = manga
+port = 3306
+login = utilisateur
+motDePasse = mot_de_passe
