@@ -1,0 +1,10 @@
+{
+  "name": "demo-boutique-manga",
+  "private": true,
+  "description": "Page hôte de la démo en ligne : PHP 8.4 en WebAssembly dans le navigateur",
+  "devDependencies": {
+    "@php-wasm/universal": "3.1.71",
+    "@php-wasm/web": "3.1.71",
+    "esbuild": "0.25.12"
+  }
+}

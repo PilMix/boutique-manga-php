@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><title>Boutique de mangas</title>
+<script>
+  // Un lien direct vers une page PHP (ex. lien d'activation) : on le rouvre dans la démo.
+  var prefixe = "/boutique-manga-php/";
+  var p = location.pathname;
+  if (p.indexOf(prefixe) === 0 && /\.php$/.test(p)) location.replace(prefixe + "#" + p.slice(prefixe.length) + location.search);
+  else location.replace(prefixe);
+</script></head><body></body></html>

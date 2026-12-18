@@ -17,6 +17,14 @@ class ConnexionBaseDeDonnees {
             INI_SCANNER_RAW
         );
 
+        // Démo en ligne : base SQLite (PHP tourne dans le navigateur, sans serveur MariaDB)
+        if (!empty($configurationBaseDeDonnees['sqlite'])) {
+            $this->pdo = new PDO("sqlite:" . $configurationBaseDeDonnees['sqlite']);
+            $this->pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+            $this->pdo->exec("PRAGMA foreign_keys = ON");
+            return;
+        }
+
         $nomHote = $configurationBaseDeDonnees['nomHote'];
         $port = $configurationBaseDeDonnees['port'];
         $nomBaseDeDonnees = $configurationBaseDeDonnees['nomBaseDeDonnees'];

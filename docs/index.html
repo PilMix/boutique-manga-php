@@ -1,90 +1,93 @@
 <!DOCTYPE html>
 <html lang="fr">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Catalogue</title>
-        <link rel="stylesheet" href="ressources/css/navstyle.css">
-        <link rel="stylesheet" href="ressources/css/Admin.css">
-    </head>
-    <body>
-        <header>
-            <nav>
-                <a class="logo" href="index.html">Site Manga</a>
-                <div class="nav-liens">
-                    <a href="index.html">Catalogue</a>
-                    <a href="panier.html">Panier (<span data-nb-panier>0</span>)</a>
-                    <a href="compte.html">Connexion</a>
-                    <a class="bouton-nav" href="compte.html">Créer un compte</a>
-                </div>
-            </nav>
-        </header>
-        <main>
-            <div class="alert alert-info">Démo statique du projet R3.01 : catalogue et panier fonctionnent dans le navigateur. Les comptes, commandes et l'administration demandent le serveur PHP (<a href="https://github.com/PilMix/boutique-manga-php">code sur GitHub</a>).</div>
-<h1>Catalogue</h1>
-<div class="catalogue">
-        <div class="carte-manga">
-            <a href="manga-1.html"><img src="ressources/img/one-piece-1.jpg" alt="One Piece - Tome 1"></a>
-            <h2><a href="manga-1.html">One Piece - Tome 1</a></h2>
-            <p class="auteur">Eiichiro Oda</p>
-            <p class="prix">6,90 €</p>
-            <p class="en-stock">En stock</p>
-        </div>
-        <div class="carte-manga">
-            <a href="manga-2.html"><img src="ressources/img/naruto-1.jpg" alt="Naruto - Tome 1"></a>
-            <h2><a href="manga-2.html">Naruto - Tome 1</a></h2>
-            <p class="auteur">Masashi Kishimoto</p>
-            <p class="prix">6,85 €</p>
-            <p class="en-stock">En stock</p>
-        </div>
-        <div class="carte-manga">
-            <a href="manga-3.html"><img src="ressources/img/dragon-ball-1.jpg" alt="Dragon Ball - Tome 1"></a>
-            <h2><a href="manga-3.html">Dragon Ball - Tome 1</a></h2>
-            <p class="auteur">Akira Toriyama</p>
-            <p class="prix">6,95 €</p>
-            <p class="en-stock">En stock</p>
-        </div>
-        <div class="carte-manga">
-            <a href="manga-4.html"><img src="ressources/img/berserk-1.jpg" alt="Berserk - Tome 1"></a>
-            <h2><a href="manga-4.html">Berserk - Tome 1</a></h2>
-            <p class="auteur">Kentaro Miura</p>
-            <p class="prix">7,90 €</p>
-            <p class="en-stock">En stock</p>
-        </div>
-        <div class="carte-manga">
-            <a href="manga-5.html"><img src="ressources/img/jujutsu-kaisen-1.jpg" alt="Jujutsu Kaisen - Tome 1"></a>
-            <h2><a href="manga-5.html">Jujutsu Kaisen - Tome 1</a></h2>
-            <p class="auteur">Gege Akutami</p>
-            <p class="prix">6,90 €</p>
-            <p class="en-stock">En stock</p>
-        </div>
-        <div class="carte-manga">
-            <a href="manga-6.html"><img src="ressources/img/the-quintessential-quintuplets-1.jpg" alt="The Quintessential Quintuplets - Tome 1"></a>
-            <h2><a href="manga-6.html">The Quintessential Quintuplets - Tome 1</a></h2>
-            <p class="auteur">Negi Haruba</p>
-            <p class="prix">6,99 €</p>
-            <p class="en-stock">En stock</p>
-        </div>
-        <div class="carte-manga">
-            <a href="manga-7.html"><img src="ressources/img/vinland-saga-1.jpg" alt="Vinland Saga - Tome 1"></a>
-            <h2><a href="manga-7.html">Vinland Saga - Tome 1</a></h2>
-            <p class="auteur">Makoto Yukimura</p>
-            <p class="prix">8,45 €</p>
-            <p class="en-stock">En stock</p>
-        </div>
-        <div class="carte-manga">
-            <a href="manga-8.html"><img src="ressources/img/your-lie-in-april-1.jpg" alt="Your Lie in April - Tome 1"></a>
-            <h2><a href="manga-8.html">Your Lie in April - Tome 1</a></h2>
-            <p class="auteur">Naoshi Arakawa</p>
-            <p class="prix">6,95 €</p>
-            <p class="indisponible">Indisponible</p>
-        </div>
-</div>
-        </main>
-        <footer>
-            <p>Site de vente de Mangas</p>
-        </footer>
-        <script>var MANGAS = {"1": {"nom": "One Piece - Tome 1", "img": "one-piece-1.jpg", "prix": 6.9, "stock": 25}, "2": {"nom": "Naruto - Tome 1", "img": "naruto-1.jpg", "prix": 6.85, "stock": 18}, "3": {"nom": "Dragon Ball - Tome 1", "img": "dragon-ball-1.jpg", "prix": 6.95, "stock": 12}, "4": {"nom": "Berserk - Tome 1", "img": "berserk-1.jpg", "prix": 7.9, "stock": 8}, "5": {"nom": "Jujutsu Kaisen - Tome 1", "img": "jujutsu-kaisen-1.jpg", "prix": 6.9, "stock": 30}, "6": {"nom": "The Quintessential Quintuplets - Tome 1", "img": "the-quintessential-quintuplets-1.jpg", "prix": 6.99, "stock": 4}, "7": {"nom": "Vinland Saga - Tome 1", "img": "vinland-saga-1.jpg", "prix": 8.45, "stock": 15}, "8": {"nom": "Your Lie in April - Tome 1", "img": "your-lie-in-april-1.jpg", "prix": 6.95, "stock": 0}};</script>
-        <script src="ressources/panier.js"></script>
-    </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique de mangas : démo en ligne (projet PHP R3.01)</title>
+<meta name="description" content="Le site PHP complet du projet R3.01, exécuté dans le navigateur par PHP 8.4 en WebAssembly avec une base SQLite.">
+<script type="importmap">
+{ "imports": {
+  "@php-wasm/web-8-4": "./php/web-8-4/index.js",
+  "wasm-feature-detect": "./php/wasm-feature-detect.js"
+} }
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { display: flex; flex-direction: column; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1d2433; background: #f4f5f7; }
+  .bandeau { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; padding: .5rem 1rem; background: #10172a; color: #dfe6f3; }
+  .bandeau p { margin: 0; flex: 1 1 22rem; }
+  .bandeau strong { color: #fff; }
+  .bandeau nav { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .bandeau button, .bandeau a.bouton { font: inherit; padding: .35rem .7rem; border-radius: 6px; border: 1px solid #3a4863; background: #1b2540; color: #fff; cursor: pointer; text-decoration: none; }
+  .bandeau button:hover, .bandeau a.bouton:hover { background: #26345a; }
+  .pastille { display: inline-block; min-width: 1.4em; padding: 0 .35em; margin-left: .2em; border-radius: 99px; background: #0b4f9c; text-align: center; }
+  .barre-adresse { display: flex; align-items: center; gap: .5rem; padding: .3rem 1rem; background: #e6e9ef; border-bottom: 1px solid #cfd5df; font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; color: #4a5466; overflow: hidden; white-space: nowrap; }
+  .barre-adresse span { overflow: hidden; text-overflow: ellipsis; }
+  #chargement-page { width: .7rem; height: .7rem; border-radius: 50%; border: 2px solid #0b4f9c; border-right-color: transparent; animation: tourne .7s linear infinite; flex: none; }
+  .zone { position: relative; flex: 1; min-height: 0; }
+  #vue { width: 100%; height: 100%; border: 0; display: block; background: #f4f5f7; }
+  #demarrage { position: absolute; inset: 0; display: grid; place-content: center; gap: 1rem; text-align: center; background: #f4f5f7; }
+  #demarrage .roue { width: 2.4rem; height: 2.4rem; margin: auto; border-radius: 50%; border: 4px solid #0b4f9c; border-right-color: transparent; animation: tourne .8s linear infinite; }
+  #demarrage p { margin: 0; max-width: 32rem; }
+  #demarrage small { color: #5b6578; }
+  [hidden] { display: none !important; }
+  @keyframes tourne { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { #chargement-page, #demarrage .roue { animation-duration: 3s; } }
+  dialog { width: min(36rem, calc(100vw - 2rem)); max-height: calc(100vh - 4rem); border: 0; border-radius: 10px; padding: 1.2rem 1.4rem; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+  dialog::backdrop { background: rgba(16,23,42,.55); }
+  dialog h2 { margin: 0 0 .8rem; font-size: 1.15rem; }
+  dialog table { width: 100%; border-collapse: collapse; margin-bottom: .8rem; }
+  dialog th, dialog td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid #e3e6ec; }
+  dialog code { background: #eef1f6; padding: .1rem .35rem; border-radius: 4px; }
+  dialog .fermer { float: right; font: inherit; border: 0; background: none; font-size: 1.3rem; line-height: 1; cursor: pointer; color: #5b6578; }
+  .email { border: 1px solid #e3e6ec; border-radius: 8px; padding: .7rem .9rem; margin-bottom: .7rem; }
+  .email header { display: grid; gap: .1rem; margin-bottom: .5rem; padding-bottom: .5rem; border-bottom: 1px solid #eef1f6; }
+  .email header span, .email header small { color: #5b6578; }
+  .email a { color: #0b4f9c; font-weight: 600; }
+  .vide { color: #5b6578; }
+  .note { color: #5b6578; margin: 0; }
+</style>
+</head>
+<body>
+  <div class="bandeau">
+    <p><strong>Démo en ligne du projet PHP R3.01.</strong> Le vrai code du site tourne dans votre navigateur (PHP 8.4 en WebAssembly, base SQLite). Ce que vous faites reste sur votre appareil.</p>
+    <nav>
+      <button id="bouton-comptes" type="button">Comptes de test</button>
+      <button id="bouton-boite" type="button">Boîte mail<span class="pastille" id="nb-emails">0</span></button>
+      <button id="bouton-reinit" type="button">Réinitialiser</button>
+      <a class="bouton" href="https://github.com/PilMix/boutique-manga-php" target="_blank" rel="noopener">Code sur GitHub</a>
+    </nav>
+  </div>
+  <div class="barre-adresse"><span id="chargement-page" hidden></span><span id="adresse"></span></div>
+  <div class="zone">
+    <iframe id="vue" title="Site de la boutique de mangas"></iframe>
+    <div id="demarrage">
+      <div class="roue"></div>
+      <p id="etat">Chargement…</p>
+      <small>Premier chargement : PHP pèse environ 20 Mo, il est ensuite gardé en cache.</small>
+    </div>
+  </div>
+
+  <dialog id="comptes">
+    <button class="fermer" type="button" data-fermer aria-label="Fermer">×</button>
+    <h2>Comptes de test</h2>
+    <table>
+      <tr><th>Login</th><th>Mot de passe</th><th>Rôle</th></tr>
+      <tr><td><code>admin</code></td><td><code>admin-demo</code></td><td>Administrateur : ajout, modification et suppression de mangas, gestion des comptes</td></tr>
+      <tr><td><code>lecteur</code></td><td><code>lecteur-demo</code></td><td>Client, avec deux commandes passées</td></tr>
+      <tr><td><code>otaku</code></td><td><code>otaku-demo</code></td><td>Client, avec une commande passée</td></tr>
+    </table>
+    <p class="note">Vous pouvez aussi créer votre propre compte : l'email d'activation arrive dans la boîte mail de la démo.</p>
+  </dialog>
+
+  <dialog id="boite">
+    <button class="fermer" type="button" data-fermer aria-label="Fermer">×</button>
+    <h2>Boîte mail de la démo</h2>
+    <p class="note" style="margin-bottom:.8rem">Sans serveur, aucun email ne part vraiment : ceux que le site envoie (activation de compte, changement d'adresse) sont déposés ici.</p>
+    <div id="liste-emails"></div>
+  </dialog>
+
+  <script type="module" src="hote.js"></script>
+</body>
 </html>

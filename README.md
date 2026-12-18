@@ -2,7 +2,11 @@
 
 Boutique en ligne de mangas (tomes individuels), développée en **PHP natif, sans framework**, en reprenant l'architecture MVC vue en TD. Projet de 2e année de BUT Informatique (IUT de Montpellier-Sète), réalisé en trinôme.
 
-**Démo en ligne** : https://pilmix.github.io/boutique-manga-php/ (version statique générée par `outils/generer_demo.py` : catalogue, fiches et panier ; les comptes, commandes et l'administration demandent le serveur PHP).
+**Démo en ligne** : https://pilmix.github.io/boutique-manga-php/
+
+La démo fait tourner le vrai code PHP du projet directement dans le navigateur (PHP 8.4 compilé en WebAssembly, base SQLite gardée sur l'appareil du visiteur) : catalogue, panier, inscription avec validation par email, connexion, commandes et administration. Comptes de test : `admin` / `admin-demo`, `lecteur` / `lecteur-demo`, `otaku` / `otaku-demo`. Sans serveur, les emails d'activation arrivent dans une « boîte mail de démo » affichée par la page.
+
+Pour la reconstruire : `python3 outils/generer_demo.py` puis `sh outils/demo-wasm/construire.sh` (résultat dans `docs/`).
 
 ![Le catalogue](docs/php-catalogue.webp)
 
